@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data
+data/
+!data/.gitkeep
+
+# Model storage / checkpoints
+model_storage/
+!model_storage/.gitkeep
+
+*.h5
+*.keras
+*.ckpt
+*.pt
+*.pth
+
+# SLURM logs
+*.out
+*.err
+container/slurms/
+
+# Container binaries
+*.sif
+*.tar
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
