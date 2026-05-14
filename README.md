@@ -14,7 +14,7 @@ The pipeline includes image loading, data augmentation, stratified cross-validat
 
 
 ## Reproducibility
-### Docker and Singularity/Apptainer Support
+### Docker and Singularity Support
 
 This project was developed and run inside a Docker-based environment. The Docker image can also be converted into a Singularity/Apptainer image for use on HPC systems or other multi-user computing platforms.
 
