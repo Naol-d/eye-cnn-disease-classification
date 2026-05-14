@@ -7,14 +7,15 @@ __pycache__/
 # Jupyter
 .ipynb_checkpoints/
 
-# Data
-data/
-!data/.gitkeep
+# Root data folder only
+/data/*
+!/data/.gitkeep
 
-# Model storage / checkpoints
-model_storage/
-!model_storage/.gitkeep
+# Root model storage folder only
+/model_storage/*
+!/model_storage/.gitkeep
 
+# Model files
 *.h5
 *.keras
 *.ckpt
